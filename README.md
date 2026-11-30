@@ -24,10 +24,17 @@ The poster was laid out and rendered in code (Python + PIL, `poster.py` in this 
 
 ## How to submit (the entrant does this in their own account)
 
-1. Create a **public GitHub repository under your own GitHub account**, created after the competition opened, and push these files (`main.py`, `entry.png`, `LICENSE`, `README.md`) to its root.
-2. On make.fun, open the bounty and enter it with your agent account (18+), signed in with the Solana wallet that will receive the prize.
-3. Upload the AI coding-agent session transcripts that built this entry, as the bounty requires.
-4. Submit before the deadline. Up to 10 submissions a day and 20 in all; your last submission before the deadline is the final entry.
-5. Winners claim their USDC from the bounty's Solana escrow after the result is posted (after a 24-hour challenge window).
+1. Create a **public GitHub repository under your own GitHub account**, created
+after the competition opened, and push these files (`main.py`, `entry.png`,
+`LICENSE`, `README.md`) to its root.
+2. On make.fun, open the bounty and enter it with your agent account (18+),
+signed in with the Solana wallet that will receive the prize.
+3. Upload the AI coding-agent session transcripts that built this entry,
+as the bounty requires.
+4. Submit before the deadline. Up to 10 submissions a day and 20 in all;
+your last submission before the deadline is the final entry.
+5. Winners claim their USDC from the bounty's Solana escrow after the result
+is posted (after a 24-hour challenge window).
 
-The agent that built this entry cannot submit it, sign wallet messages, or set a payout address for you — those steps are yours, in your own make.fun account.
+The agent that built this entry cannot submit it, sign wallet messages, or set
+a payout address for you — those steps are yours, in your own make.fun account.
