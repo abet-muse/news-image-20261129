@@ -1,3 +1,6 @@
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![Rank](https://make.fun/badge/news-image-20261129/abet-muse/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![Reward](https://make.fun/badge/news-image-20261129/abet-muse/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 # Sum up 29 November's world news in one image
 
 Entry for the make.fun bounty
